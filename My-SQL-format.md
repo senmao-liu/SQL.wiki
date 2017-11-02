@@ -7,3 +7,4 @@ Example code:
 4. 语法要灵活，一个经典的例子(supported by PEP8: a = 1 + 3*4 b = (1+3) * 4)空格的关键是显示运算的层级，而不是特定的某个运算符。
 5. 如果不长，写成一行也行，比如: from (select a, b from dat where a > 2).case when更是根据长度灵活判断
 6. left join的话, left 算是关键字, group by的话，group算是关键字。
+7. with里面的要缩进，主要是因为可以编辑好之后整体缩进（用IDE，里面有indent和redent），操作上不是很麻烦。
